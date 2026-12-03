@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arjun &amp; Sia | Royal Wedding Invitation — Jaipur</title>
+  <meta name="description" content="Join us for the royal union of Arjun Singh &amp; Sia Sharma at Mandawa Haveli, Jaipur — February 18–20, 2027." />
+  <meta property="og:title" content="Arjun &amp; Sia | Wedding Invitation" />
+  <meta property="og:description" content="A Royal Union of Arjun &amp; Sia • February 18–20, 2027 • Jaipur, India" />
+  <meta property="og:image" content="./assets/couple-hero-1.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="./app.js"></script>
+</head>
+<body class="antialiased overflow-hidden bg-[#090807] text-[#f8f4ec]">
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress" class="fixed top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[#8a6c39] via-[#e5c483] to-[#cba35c] z-[110] origin-left scale-x-0 transition-transform duration-150"></div>
+
+  <!-- ======================================================================
+       ROYAL ENTRANCE CURTAIN GATE
+       ====================================================================== -->
+  <div id="entrance-curtain" class="curtain-overlay fixed inset-0 z-[100] flex items-center justify-center overflow-hidden">
+    <!-- Left Velvet Door -->
+    <div class="curtain-door-left absolute inset-y-0 left-0 w-1/2 bg-gradient-to-br from-[#5d1f28] via-[#48151d] to-[#26090e] border-r border-[#cba35c]/40 shadow-[15px_0_45px_rgba(0,0,0,0.8)]">
+      <div class="absolute inset-4 md:inset-8 border border-[#cba35c]/25 pointer-events-none"></div>
+    </div>
+    <!-- Right Velvet Door -->
+    <div class="curtain-door-right absolute inset-y-0 right-0 w-1/2 bg-gradient-to-bl from-[#5d1f28] via-[#48151d] to-[#26090e] border-l border-[#cba35c]/40 shadow-[-15px_0_45px_rgba(0,0,0,0.8)]">
+      <div class="absolute inset-4 md:inset-8 border border-[#cba35c]/25 pointer-events-none"></div>
+    </div>
+
+    <!-- Center Emblem & Open Action -->
+    <div class="relative z-10 flex flex-col items-center text-center px-6 max-w-md">
+      <p class="text-[#e5c483] uppercase tracking-[0.42em] text-[10px] md:text-xs font-semibold mb-4">Shubh Vivah Invitation</p>
+      <h2 class="font-royal italic text-5xl md:text-7xl text-[#f8f4ec] mb-2">Arjun &amp; Sia</h2>
+      <p class="text-[#f8f4ec]/65 text-xs uppercase tracking-[0.3em] mb-10">18 – 20 February 2027 • Jaipur</p>
+
+      <button id="curtain-open-btn" type="button" class="wax-seal-btn relative w-24 h-24 rounded-full flex items-center justify-center cursor-pointer group focus:outline-none focus:ring-2 focus:ring-[#e5c483]" aria-label="Open Wedding Invitation with Music">
+        <div class="w-16 h-16 rounded-full border border-[#5d1f28]/45 flex items-center justify-center">
+          <span class="font-royal italic font-bold text-3xl text-[#48151d] select-none">AS</span>
+        </div>
+      </button>
+      <p class="mt-6 text-[#e5c483] text-xs uppercase tracking-[0.35em] font-medium">Tap Seal to Open Invitation</p>
+      <button id="curtain-quiet-btn" type="button" class="mt-4 text-[11px] uppercase tracking-[0.25em] text-[#f8f4ec]/50 hover:text-[#f8f4ec] underline underline-offset-4 cursor-pointer transition-colors">
+        Enter without music
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       FLOATING NAVIGATION & AUDIO CONTROL
+       ====================================================================== -->
+  <nav aria-label="Primary Navigation" class="no-print fixed bottom-5 left-1/2 -translate-x-1/2 z-[80] bg-[#14110e]/85 backdrop-blur-xl border border-[#cba35c]/25 rounded-full px-2 py-1.5 shadow-[0_20px_50px_rgba(0,0,0,0.75)] flex items-center gap-1 max-w-[94vw] overflow-x-auto scrollbar-hide">
+    <a href="#intro" data-nav-target="intro" class="px-3.5 py-2 rounded-full text-[10px] uppercase tracking-[0.2em] transition-all whitespace-nowrap">Invite</a>
+    <a href="#story" data-nav-target="story" class="px-3.5 py-2 rounded-full text-[10px] uppercase tracking-[0.2em] transition-all whitespace-nowrap">Couple</a>
+    <a href="#gallery" data-nav-target="gallery" class="px-3.5 py-2 rounded-full text-[10px] uppercase tracking-[0.2em] transition-all whitespace-nowrap">Gallery</a>
+    <a href="#events" data-nav-target="events" class="px-3.5 py-2 rounded-full text-[10px] uppercase tracking-[0.2em] transition-all whitespace-nowrap">Events</a>
+    <a href="#destination" data-nav-target="destination" class="px-3.5 py-2 rounded-full text-[10px] uppercase tracking-[0.2em] transition-all whitespace-nowrap">Venue</a>
+    <a href="#rsvp" data-nav-target="rsvp" class="px-3.5 py-2 rounded-full text-[10px] uppercase tracking-[0.2em] transition-all whitespace-nowrap">RSVP</a>
+  </nav>
+
+  <button id="floating-audio-btn" type="button" aria-pressed="false" class="no-print fixed top-5 right-5 z-[80] flex items-center gap-2.5 bg-[#16120e]/85 hover:bg-[#1f1a14] backdrop-blur-xl border border-[#cba35c]/30 rounded-full px-4 py-2 text-[11px] uppercase tracking-[0.2em] text-[#e5c483] shadow-xl cursor-pointer transition-all">
+    <span class="flex items-end gap-[2px] h-3.5 w-4" aria-hidden="true">
+      <span class="eq-bar w-[2.5px] bg-[#cba35c] rounded-full"></span>
+      <span class="eq-bar w-[2.5px] bg-[#cba35c] rounded-full"></span>
+      <span class="eq-bar w-[2.5px] bg-[#cba35c] rounded-full"></span>
+      <span class="eq-bar w-[2.5px] bg-[#cba35c] rounded-full"></span>
+    </span>
+    <span id="floating-audio-label">Music Off</span>
+  </button>
+
+  <!-- Ambient Background Layers -->
+  <div class="fixed inset-0 -z-10 pointer-events-none overflow-hidden">
+    <div class="absolute -top-[12%] -left-[10%] w-[60%] h-[60%] bg-[#4c171f]/25 blur-[130px] rounded-full"></div>
+    <div class="absolute -bottom-[14%] -right-[10%] w-[65%] h-[65%] bg-[#1a2b22]/25 blur-[140px] rounded-full"></div>
+    <div class="absolute inset-0 grain-overlay"></div>
+    <div id="gold-particles" class="absolute inset-0 overflow-hidden"></div>
+  </div>
+
+  <main class="relative">
+
+    <!-- ====================================================================
+         SECTION 1: HERO INVITE + WAX REVEAL + PHOTO STACK + VINYL PLAYER
+         ==================================================================== -->
+    <section id="intro" class="relative min-h-screen flex flex-col items-center justify-center px-6 lg:px-16 py-24 overflow-hidden">
+      <!-- Giant Monogram Watermark -->
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.035]">
+        <span class="text-[42vw] lg:text-[30vw] font-royal italic text-[#cba35c] select-none leading-none">AS</span>
+      </div>
+
+      <div class="relative z-10 w-full max-w-7xl grid grid-cols-1 lg:grid-cols-12 items-center gap-12 lg:gap-10">
+
+        <!-- Left Column: Title + Wax-Seal Date Reveal + CTAs -->
+        <div class="lg:col-span-4 text-center lg:text-left order-2 lg:order-1">
+          <div class="inline-flex items-center gap-3 mb-5">
+            <span class="w-8 h-[1px] bg-[#cba35c]/60 hidden lg:inline-block"></span>
+            <p class="text-[#cba35c] uppercase tracking-[0.38em] text-[11px] font-semibold">You are cordially invited</p>
+          </div>
+
+          <h1 class="font-royal text-6xl sm:text-7xl xl:text-8xl italic text-[#f8f4ec] leading-[0.92] mb-7">
+            Arjun
+            <span class="text-3xl sm:text-4xl align-middle font-normal text-[#cba35c]/75 block sm:inline sm:mx-3">&amp;</span>
+            Sia
+          </h1>
+
+          <!-- Interactive Wax-Seal Date & City Card -->
+          <div class="wax-doors-card relative rounded-2xl border border-[#cba35c]/30 bg-white/[0.04] backdrop-blur-md p-6 mb-7 cursor-pointer overflow-hidden shadow-2xl" tabindex="0" role="button" aria-expanded="false" aria-label="Tap to reveal wedding date and location">
+            <div class="reveal-content flex flex-col sm:flex-row lg:flex-col xl:flex-row items-center lg:items-start justify-between gap-4">
+              <div class="text-center sm:text-left">
+                <p class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] mb-1">The Dates</p>
+                <p class="text-[#f8f4ec] font-medium tracking-[0.14em] text-base uppercase">18 – 20 Feb 2027</p>
+              </div>
+              <div class="hidden sm:block lg:hidden xl:block w-[1px] h-8 bg-[#cba35c]/25"></div>
+              <div class="text-center sm:text-left">
+                <p class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] mb-1">The City</p>
+                <p class="text-[#f8f4ec] font-medium tracking-[0.14em] text-base uppercase">Jaipur, India</p>
+              </div>
+            </div>
+
+            <!-- Velvet Doors Overlay -->
+            <div class="absolute inset-0 z-10 flex pointer-events-none">
+              <div class="door-left flex-1 bg-gradient-to-r from-[#581f28] to-[#72323b] border-r border-[#cba35c]/35"></div>
+              <div class="door-right flex-1 bg-gradient-to-l from-[#581f28] to-[#72323b] border-l border-[#cba35c]/35"></div>
+            </div>
+            <div class="seal-center absolute inset-0 z-20 flex flex-col items-center justify-center pointer-events-none">
+              <div class="w-12 h-12 rounded-full wax-seal-btn flex items-center justify-center mb-1.5">
+                <span class="font-royal italic font-bold text-lg text-[#48151d]">AS</span>
+              </div>
+              <span class="text-[10px] uppercase tracking-[0.32em] text-[#f3dca8]">Tap Seal to Reveal Dates</span>
+            </div>
+          </div>
+
+          <p class="max-w-md mx-auto lg:mx-0 text-[#f8f4ec]/65 font-light text-base leading-relaxed mb-8">
+            Join us for three sun-drenched days of music, sacred rituals, and timeless celebration amidst the sandstone courtyards of Jaipur.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3">
+            <a href="#rsvp" class="px-7 py-3.5 rounded-full bg-[#cba35c] hover:bg-[#dfc07e] text-[#090807] font-bold uppercase tracking-[0.22em] text-[11px] transition-all shadow-[0_10px_30px_rgba(203,163,92,0.28)]">
+              RSVP Now
+            </a>
+            <button type="button" data-save-main-calendar class="px-6 py-3.5 rounded-full border border-[#cba35c]/40 hover:border-[#cba35c] text-[#e5c483] hover:text-[#f8f4ec] uppercase tracking-[0.2em] text-[11px] font-medium transition-colors cursor-pointer">
+              Save the Date (.ics)
+            </button>
+          </div>
+        </div>
+
+        <!-- Center Column: Interactive 3D Photo Card Stack -->
+        <div class="lg:col-span-4 flex flex-col items-center justify-center order-1 lg:order-2">
+          <div id="hero-photo-stack" class="relative w-[260px] sm:w-[300px] xl:w-[340px] aspect-[3/4] mb-7"></div>
+
+          <div class="flex items-center gap-4">
+            <button id="stack-prev-btn" type="button" aria-label="Previous couple portrait" class="w-9 h-9 rounded-full border border-[#cba35c]/30 hover:border-[#cba35c] flex items-center justify-center text-[#cba35c] hover:bg-[#cba35c]/10 transition-colors cursor-pointer">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <div id="stack-dots" class="flex items-center gap-2"></div>
+            <button id="stack-next-btn" type="button" aria-label="Next couple portrait" class="w-9 h-9 rounded-full border border-[#cba35c]/30 hover:border-[#cba35c] flex items-center justify-center text-[#cba35c] hover:bg-[#cba35c]/10 transition-colors cursor-pointer">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <p id="stack-caption" class="mt-2.5 text-[10px] uppercase tracking-[0.28em] text-[#cba35c]/75">Swipe or tap card to explore</p>
+        </div>
+
+        <!-- Right Column: Interactive Vinyl Turntable -->
+        <div class="lg:col-span-4 flex justify-center order-3">
+          <div id="vinyl-player" class="vinyl-player relative w-full max-w-[330px] aspect-square bg-gradient-to-br from-[#1d1915] to-[#110e0b] rounded-[30px] shadow-[0_35px_75px_-15px_rgba(0,0,0,0.85)] p-6 flex items-center justify-center border border-[#cba35c]/20 hover:border-[#cba35c]/45 transition-all duration-500">
+            <div class="absolute inset-0 rounded-[30px] border-[8px] border-[#211d18] pointer-events-none"></div>
+
+            <!-- Turntable Platter -->
+            <div class="relative w-full h-full rounded-full bg-[#0d0b09] shadow-inner flex items-center justify-center">
+              <button id="vinyl-disc-btn" type="button" aria-label="Play or pause wedding serenade vinyl" class="vinyl-disc relative w-[90%] h-[90%] rounded-full bg-gradient-to-br from-[#0b0b0b] via-[#1c1a18] to-[#0b0b0b] cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#cba35c] shadow-2xl">
+                <!-- Grooves -->
+                <span class="absolute inset-3 rounded-full border border-white/5 pointer-events-none"></span>
+                <span class="absolute inset-6 rounded-full border border-white/5 pointer-events-none"></span>
+                <span class="absolute inset-9 rounded-full border border-white/5 pointer-events-none"></span>
+                <span class="absolute inset-12 rounded-full border border-white/5 pointer-events-none"></span>
+                <span class="absolute inset-[60px] rounded-full border border-white/5 pointer-events-none"></span>
+                <!-- Gold Center Label -->
+                <span class="absolute inset-0 m-[34%] rounded-full bg-gradient-to-br from-[#e5c483] to-[#b5893e] flex flex-col items-center justify-center text-[#1a130b] border-4 border-black/30 shadow-inner">
+                  <span class="font-royal italic text-xs font-bold tracking-widest">A &amp; S</span>
+                  <span class="text-[7px] uppercase tracking-[0.2em] opacity-80">Jaipur '27</span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-[#0d0b09] mt-1"></span>
+                </span>
+              </button>
+
+              <!-- Tonearm -->
+              <svg class="tonearm absolute top-3 right-3 w-20 h-44 pointer-events-none drop-shadow-xl" viewBox="0 0 80 180" fill="none">
+                <circle cx="58" cy="22" r="14" fill="#2a241e" stroke="#cba35c" stroke-width="2" />
+                <circle cx="58" cy="22" r="5" fill="#cba35c" />
+                <path d="M58 22 L46 112 L34 138" stroke="#9d8d78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="26" y="132" width="12" height="20" rx="2" transform="rotate(24 32 142)" fill="#181512" stroke="#cba35c" stroke-width="1.2" />
+              </svg>
+            </div>
+
+            <!-- Turntable Footer Controls -->
+            <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-3 bg-[#090807]/85 backdrop-blur-md border border-white/10 rounded-full px-3.5 py-1.5 z-20">
+              <button id="vinyl-toggle-btn" type="button" aria-label="Toggle turntable power" class="w-5 h-5 rounded-full bg-[#1a1714] border border-[#cba35c]/40 flex items-center justify-center cursor-pointer">
+                <span id="vinyl-led" class="w-2 h-2 rounded-full bg-rose-500 transition-all"></span>
+              </button>
+              <span id="vinyl-status-text" class="text-[#e5c483] font-royal italic text-xs tracking-widest whitespace-nowrap">Tap Disc to Play</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <a href="#story" class="mt-14 flex flex-col items-center gap-2 text-[#cba35c]/60 hover:text-[#cba35c] transition-colors">
+        <span class="text-[10px] uppercase tracking-[0.32em]">Scroll to Explore</span>
+        <svg class="w-5 h-5 animate-gentle-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: TWO SOULS, ONE JOURNEY + STORY TIMELINE
+         ==================================================================== -->
+    <section id="story" class="relative py-24 px-6 overflow-hidden">
+      <div class="max-w-6xl mx-auto relative z-10">
+        <div class="text-center mb-20 reveal-up">
+          <span class="text-[#cba35c] uppercase tracking-[0.4em] text-xs font-semibold block mb-4">The Royal Union</span>
+          <h2 class="font-royal text-5xl md:text-7xl italic text-[#f8f4ec]">Two Souls, One Journey</h2>
+          <div class="flex items-center justify-center gap-4 mt-7">
+            <div class="w-14 md:w-28 h-[1px] bg-gradient-to-r from-transparent to-[#cba35c]/50"></div>
+            <svg class="w-5 h-5 text-[#cba35c]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            <div class="w-14 md:w-28 h-[1px] bg-gradient-to-l from-transparent to-[#cba35c]/50"></div>
+          </div>
+        </div>
+
+        <!-- Bride & Groom Bios -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 relative mb-24">
+          <div class="hidden lg:block absolute left-1/2 top-6 bottom-6 w-[1px] bg-gradient-to-b from-transparent via-[#cba35c]/30 to-transparent -translate-x-1/2"></div>
+
+          <!-- Groom -->
+          <div class="reveal-left flex flex-col items-center lg:items-end text-center lg:text-right">
+            <div class="max-w-md space-y-5">
+              <div>
+                <span class="text-[#cba35c]/70 uppercase tracking-[0.28em] text-[10px] font-bold">The Groom</span>
+                <h3 class="font-royal text-5xl md:text-6xl italic text-[#f8f4ec] mt-2">Arjun Singh</h3>
+              </div>
+              <div class="space-y-3 pt-3 text-[#f8f4ec]/80 font-light">
+                <p class="text-xs uppercase tracking-[0.18em] text-[#cba35c]">Education &amp; Craft</p>
+                <p class="text-lg">MBA, IIM Ahmedabad &bull; Senior Product Manager</p>
+              </div>
+              <div class="pt-4 border-t border-white/10">
+                <span class="text-[#cba35c]/60 uppercase tracking-[0.22em] text-[10px] block mb-1">Son of</span>
+                <p class="font-royal text-2xl italic text-[#f8f4ec]/90">Shri Vikram Singh &amp; Smt. Meenakshi Singh</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bride -->
+          <div class="reveal-right flex flex-col items-center lg:items-start text-center lg:text-left">
+            <div class="max-w-md space-y-5">
+              <div>
+                <span class="text-[#cba35c]/70 uppercase tracking-[0.28em] text-[10px] font-bold">The Bride</span>
+                <h3 class="font-royal text-5xl md:text-6xl italic text-[#f8f4ec] mt-2">Sia Sharma</h3>
+              </div>
+              <div class="space-y-3 pt-3 text-[#f8f4ec]/80 font-light">
+                <p class="text-xs uppercase tracking-[0.18em] text-[#cba35c]">Education &amp; Craft</p>
+                <p class="text-lg">M.Des, NID Ahmedabad &bull; Creative Director</p>
+              </div>
+              <div class="pt-4 border-t border-white/10">
+                <span class="text-[#cba35c]/60 uppercase tracking-[0.22em] text-[10px] block mb-1">Daughter of</span>
+                <p class="font-royal text-2xl italic text-[#f8f4ec]/90">Shri Rajesh Sharma &amp; Smt. Sunita Sharma</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Our Story Milestones -->
+        <div class="reveal-up grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="rounded-2xl bg-white/[0.03] border border-white/10 p-6 hover:border-[#cba35c]/40 transition-colors">
+            <span class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] font-semibold">2022 &bull; Ahmedabad</span>
+            <h4 class="font-royal italic text-2xl text-[#f8f4ec] mt-2 mb-2">First Filter Coffee</h4>
+            <p class="text-sm text-[#f8f4ec]/60 font-light leading-relaxed">A rainy evening across design &amp; product bookshelves turned into four hours of conversation.</p>
+          </div>
+          <div class="rounded-2xl bg-white/[0.03] border border-white/10 p-6 hover:border-[#cba35c]/40 transition-colors">
+            <span class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] font-semibold">2023 &bull; Konkan Coast</span>
+            <h4 class="font-royal italic text-2xl text-[#f8f4ec] mt-2 mb-2">Monsoon Roadtrip</h4>
+            <p class="text-sm text-[#f8f4ec]/60 font-light leading-relaxed">Shared playlists, wrong turns along misty hills, and realizing home is a person.</p>
+          </div>
+          <div class="rounded-2xl bg-white/[0.03] border border-white/10 p-6 hover:border-[#cba35c]/40 transition-colors">
+            <span class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] font-semibold">2025 &bull; Udaipur</span>
+            <h4 class="font-royal italic text-2xl text-[#f8f4ec] mt-2 mb-2">Lake Pichola Sunset</h4>
+            <p class="text-sm text-[#f8f4ec]/60 font-light leading-relaxed">A quiet wooden boat at dusk, a handwritten note, and the easiest “yes” ever spoken.</p>
+          </div>
+          <div class="rounded-2xl bg-white/[0.03] border border-[#cba35c]/30 p-6 bg-gradient-to-br from-[#cba35c]/10 to-transparent">
+            <span class="text-[10px] uppercase tracking-[0.28em] text-[#e5c483] font-semibold">Feb 2027 &bull; Jaipur</span>
+            <h4 class="font-royal italic text-2xl text-[#f8f4ec] mt-2 mb-2">Forever Begins</h4>
+            <p class="text-sm text-[#f8f4ec]/70 font-light leading-relaxed">Surrounded by elders, music, and every cherished friend under Jaipur’s starlit sky.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: MEMORIES IN LIGHT (FAIRY LIGHTS PULL CORD + POLAROIDS)
+         ==================================================================== -->
+    <section id="gallery" class="gallery-section relative py-20 overflow-hidden bg-[#0a0908]">
+      <!-- Ambient Chandelier Glow when lights are switched ON -->
+      <div class="gallery-ambient-glow fixed inset-0 pointer-events-none" style="background: radial-gradient(circle at 50% 18%, rgba(203, 163, 92, 0.16), transparent 65%);"></div>
+
+      <!-- String Lights + Brass Pull Cord -->
+      <div class="relative w-full h-28 z-30 select-none">
+        <svg class="absolute top-0 w-full h-16 pointer-events-none" viewBox="0 0 1200 60" preserveAspectRatio="none">
+          <path d="M0 0 Q 60 28 120 0 T 240 0 Q 300 28 360 0 T 480 0 Q 540 28 600 0 T 720 0 Q 780 28 840 0 T 960 0 Q 1020 28 1080 0 T 1200 0" stroke="#2c2620" stroke-width="2" fill="none" />
+        </svg>
+        <div id="fairy-bulbs-row" class="absolute top-0 w-full flex justify-between px-[3%] pointer-events-none"></div>
+
+        <!-- Interactive Brass Pull Cord -->
+        <div class="absolute right-6 md:right-[12%] top-0 flex flex-col items-center z-40">
+          <button id="pull-cord-btn" type="button" aria-pressed="false" aria-label="Pull cord to toggle gallery lights" class="pull-cord-handle flex flex-col items-center cursor-pointer group focus:outline-none">
+            <span class="w-0.5 h-16 md:h-20 bg-gradient-to-b from-[#3b332b] to-[#cba35c]"></span>
+            <span class="w-6 h-9 rounded-full bg-gradient-to-b from-[#e5c483] to-[#9b7638] shadow-[0_6px_16px_rgba(0,0,0,0.65)] border border-[#725321] flex flex-col items-center justify-center gap-1 group-hover:brightness-110 transition-all">
+              <span class="w-3.5 h-[1.5px] bg-[#4c3715]/60"></span>
+              <span class="w-3.5 h-[1.5px] bg-[#4c3715]/60"></span>
+              <span class="w-3.5 h-[1.5px] bg-[#4c3715]/60"></span>
+            </span>
+          </button>
+          <span id="pull-cord-hint" class="mt-2.5 text-[10px] uppercase tracking-[0.22em] text-[#e5c483] bg-[#090807]/80 px-2.5 py-1 rounded-full border border-[#cba35c]/30 whitespace-nowrap">
+            Pull Cord to Light Up
+          </span>
+        </div>
+      </div>
+
+      <div class="relative z-20 max-w-7xl mx-auto px-6 pt-8 pb-6">
+        <div class="text-center mb-14 reveal-up">
+          <span class="text-[#cba35c] uppercase tracking-[0.4em] text-xs font-semibold block mb-3">Memories in Light</span>
+          <h2 class="font-royal text-5xl md:text-7xl italic text-[#f8f4ec]">Our Gallery</h2>
+          <p class="text-xs uppercase tracking-[0.25em] text-[#f8f4ec]/45 mt-3">Pull the brass cord above &bull; Click any Polaroid to enlarge</p>
+        </div>
+
+        <div id="polaroid-gallery-row" class="flex overflow-x-auto pb-12 pt-4 px-4 md:px-10 gap-8 md:gap-10 scrollbar-hide items-center justify-start xl:justify-center"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: WEDDING EVENTS ITINERARY (FILTERABLE + .ICS)
+         ==================================================================== -->
+    <section id="events" class="py-24 px-6 bg-[#0a0908]">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-12 reveal-up">
+          <span class="text-[#cba35c] uppercase tracking-[0.4em] text-xs font-semibold block mb-4">The Celebration</span>
+          <h2 class="font-royal text-5xl md:text-6xl italic text-[#f8f4ec]">Wedding Itinerary</h2>
+          <p class="text-[#f8f4ec]/55 font-light mt-3 max-w-xl mx-auto">Three days of heritage festivities at Mandawa Haveli. Filter by day or save individual ceremonies straight to your calendar.</p>
+        </div>
+
+        <!-- Day Filter Tabs -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5 mb-12 reveal-up" role="tablist" aria-label="Filter wedding events by day">
+          <button type="button" data-event-filter="all" class="event-tab-btn is-active px-5 py-2.5 rounded-full border border-white/15 text-[11px] uppercase tracking-[0.22em] transition-all cursor-pointer">All Celebrations</button>
+          <button type="button" data-event-filter="day1" class="event-tab-btn px-5 py-2.5 rounded-full border border-white/15 text-[11px] uppercase tracking-[0.22em] text-[#f8f4ec]/75 hover:border-[#cba35c]/50 transition-all cursor-pointer">Day 1 &bull; Feb 18</button>
+          <button type="button" data-event-filter="day2" class="event-tab-btn px-5 py-2.5 rounded-full border border-white/15 text-[11px] uppercase tracking-[0.22em] text-[#f8f4ec]/75 hover:border-[#cba35c]/50 transition-all cursor-pointer">Day 2 &bull; Feb 19</button>
+          <button type="button" data-event-filter="day3" class="event-tab-btn px-5 py-2.5 rounded-full border border-white/15 text-[11px] uppercase tracking-[0.22em] text-[#f8f4ec]/75 hover:border-[#cba35c]/50 transition-all cursor-pointer">Day 3 &bull; Feb 20</button>
+        </div>
+
+        <div id="events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: SAVE THE DATE & LIVE COUNTDOWN
+         ==================================================================== -->
+    <section id="countdown" class="py-24 px-6 bg-gradient-to-b from-[#0a0908] via-[#110d0b] to-[#090807]">
+      <div class="max-w-4xl mx-auto flex flex-col items-center text-center">
+        <div class="mb-12 reveal-up">
+          <span class="text-[#cba35c] uppercase tracking-[0.45em] text-xs font-semibold mb-3 block">Counting Every Heartbeat</span>
+          <h2 class="font-royal text-5xl md:text-7xl italic text-[#f8f4ec]">Save the Date</h2>
+        </div>
+
+        <!-- Live Countdown Timer -->
+        <div class="reveal-up grid grid-cols-4 gap-3 sm:gap-6 w-full max-w-2xl mb-12">
+          <div class="rounded-2xl bg-white/[0.04] border border-[#cba35c]/25 py-5 px-2 backdrop-blur-md">
+            <div id="cd-days" class="font-royal text-4xl sm:text-6xl text-[#f8f4ec] leading-none">00</div>
+            <div class="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-[#cba35c] mt-2">Days</div>
+          </div>
+          <div class="rounded-2xl bg-white/[0.04] border border-[#cba35c]/25 py-5 px-2 backdrop-blur-md">
+            <div id="cd-hours" class="font-royal text-4xl sm:text-6xl text-[#f8f4ec] leading-none">00</div>
+            <div class="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-[#cba35c] mt-2">Hours</div>
+          </div>
+          <div class="rounded-2xl bg-white/[0.04] border border-[#cba35c]/25 py-5 px-2 backdrop-blur-md">
+            <div id="cd-mins" class="font-royal text-4xl sm:text-6xl text-[#f8f4ec] leading-none">00</div>
+            <div class="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-[#cba35c] mt-2">Minutes</div>
+          </div>
+          <div class="rounded-2xl bg-white/[0.04] border border-[#cba35c]/25 py-5 px-2 backdrop-blur-md">
+            <div id="cd-secs" class="font-royal text-4xl sm:text-6xl text-[#e5c483] leading-none">00</div>
+            <div class="text-[9px] sm:text-[10px] uppercase tracking-[0.28em] text-[#cba35c] mt-2">Seconds</div>
+          </div>
+        </div>
+
+        <!-- Interactive Wax-Seal Save the Date Card -->
+        <div class="wax-doors-card relative w-full max-w-xl rounded-[32px] bg-white/[0.04] border border-white/10 backdrop-blur-xl py-12 px-8 cursor-pointer overflow-hidden shadow-2xl" tabindex="0" role="button" aria-expanded="false" aria-label="Tap to reveal full Save the Date card">
+          <div class="reveal-content flex flex-col items-center gap-6">
+            <div class="flex flex-col items-center">
+              <p class="text-[#cba35c] text-xs tracking-[0.55em] uppercase font-bold mb-3">February</p>
+              <div class="font-royal text-8xl sm:text-9xl text-[#f8f4ec] leading-none">20</div>
+              <p class="text-[#cba35c] text-xs tracking-[0.55em] uppercase font-bold mt-3">2027</p>
+            </div>
+            <div class="w-24 h-[1px] bg-gradient-to-r from-transparent via-[#cba35c] to-transparent opacity-50"></div>
+            <p class="text-[#f8f4ec]/80 font-light tracking-[0.28em] text-lg uppercase italic">Mandawa Haveli &bull; Jaipur</p>
+            <button type="button" data-save-main-calendar class="px-6 py-2.5 rounded-full bg-[#cba35c]/15 hover:bg-[#cba35c] text-[#e5c483] hover:text-[#090807] border border-[#cba35c]/40 text-[10px] uppercase tracking-[0.24em] font-semibold transition-all cursor-pointer">
+              Add Wedding to Calendar
+            </button>
+          </div>
+
+          <div class="absolute inset-0 z-10 flex pointer-events-none">
+            <div class="door-left flex-1 bg-gradient-to-r from-[#581f28] to-[#72323b] border-r border-[#cba35c]/35"></div>
+            <div class="door-right flex-1 bg-gradient-to-l from-[#581f28] to-[#72323b] border-l border-[#cba35c]/35"></div>
+          </div>
+          <div class="seal-center absolute inset-0 z-20 flex flex-col items-center justify-center pointer-events-none">
+            <div class="w-16 h-16 rounded-full wax-seal-btn flex items-center justify-center mb-3">
+              <span class="font-royal italic font-bold text-2xl text-[#48151d]">AS</span>
+            </div>
+            <span class="text-xs uppercase tracking-[0.35em] text-[#f3dca8]">Tap Seal to Reveal Date</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: THE VENUE & TRAVEL CONCIERGE
+         ==================================================================== -->
+    <section id="destination" class="py-24 px-6">
+      <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-14 items-center">
+        <div class="flex-1 space-y-8 reveal-left">
+          <div>
+            <span class="text-[#cba35c] uppercase tracking-[0.4em] text-xs font-semibold block mb-4">The Venue &amp; Hospitality</span>
+            <h2 class="font-royal text-5xl md:text-6xl italic leading-tight mb-6 text-[#f8f4ec]">Mandawa Haveli, Jaipur</h2>
+            <p class="text-[#f8f4ec]/65 leading-relaxed font-light text-lg">
+              Nestled in the heart of the Pink City, this 19th-century heritage mansion blends carved sandstone courtyards, brass-lit arches, and warm Rajasthani hospitality.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/10">
+              <h4 class="font-semibold text-[#e5c483] text-sm uppercase tracking-wider mb-1.5">Royal Suites</h4>
+              <p class="text-sm text-[#f8f4ec]/60 font-light">Heritage rooms are reserved for all outstation guests from Feb 18 to Feb 21.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/10">
+              <h4 class="font-semibold text-[#e5c483] text-sm uppercase tracking-wider mb-1.5">Airport Shuttles</h4>
+              <p class="text-sm text-[#f8f4ec]/60 font-light">Dedicated chauffeur transfers from Jaipur Airport (JAI) &amp; Railway Station.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/10">
+              <h4 class="font-semibold text-[#e5c483] text-sm uppercase tracking-wider mb-1.5">Jaipur Weather</h4>
+              <p class="text-sm text-[#f8f4ec]/60 font-light">Crisp winter sunshine (24°C) by day, cool 13°C evenings — pack a shawl or jacket.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/10">
+              <h4 class="font-semibold text-[#e5c483] text-sm uppercase tracking-wider mb-1.5">Guest Concierge</h4>
+              <p class="text-sm text-[#f8f4ec]/60 font-light">24/7 Hospitality Desk: <span class="text-[#f8f4ec]/90">+91 98290 00108</span></p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a id="venue-maps-link" href="https://www.google.com/maps/search/?api=1&query=Mandawa+Haveli+Jaipur+Rajasthan" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-7 py-4 bg-[#cba35c] hover:bg-[#dfc07e] text-[#090807] rounded-full font-bold uppercase tracking-[0.2em] text-xs transition-colors shadow-xl">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 0 1 3 16.382V5.618a1 1 0 0 1 1.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0 0 21 18.382V7.618a1 1 0 0 0-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+              Open in Google Maps
+            </a>
+            <button id="copy-address-btn" type="button" class="inline-flex items-center gap-2 px-6 py-4 rounded-full border border-[#cba35c]/40 hover:border-[#cba35c] text-[#e5c483] text-xs uppercase tracking-[0.2em] font-medium cursor-pointer transition-colors">
+              Copy Address
+            </button>
+          </div>
+        </div>
+
+        <div class="flex-1 w-full max-w-lg reveal-right">
+          <div class="arch-frame overflow-hidden aspect-[3/4] relative shadow-[0_30px_70px_rgba(0,0,0,0.85)] border border-[#cba35c]/30">
+            <img src="./assets/venue-jaipur.jpg" alt="Mandawa Haveli Heritage Courtyard in Jaipur at Dusk" loading="lazy" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#090807] via-transparent to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 p-5 bg-[#090807]/70 backdrop-blur-md rounded-2xl border border-[#cba35c]/25">
+              <p class="text-[10px] uppercase tracking-[0.25em] text-[#cba35c] mb-1">Sansar Chandra Road, Jaipur</p>
+              <p class="font-royal text-2xl italic text-[#f8f4ec]">“Where sandstone heritage meets candlelit romance.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 7: INTERACTIVE RSVP & DIGITAL VIP GUEST PASS
+         ==================================================================== -->
+    <section id="rsvp" class="py-24 px-6 flex items-center justify-center">
+      <div class="w-full max-w-2xl reveal-up">
+        <div class="relative bg-white/[0.04] backdrop-blur-2xl border border-[#cba35c]/25 rounded-[36px] p-8 sm:p-12 md:p-14 shadow-2xl overflow-hidden">
+          <div class="text-center mb-10">
+            <span class="text-[#cba35c] uppercase tracking-[0.38em] text-[10px] font-semibold block mb-3">Kindly Respond</span>
+            <h2 class="font-royal text-5xl italic text-[#f8f4ec] mb-2">Will You Join Us?</h2>
+            <p class="text-[#f8f4ec]/50 tracking-[0.25em] uppercase text-[10px]">Please RSVP by January 15, 2027</p>
+          </div>
+
+          <!-- RSVP Form -->
+          <form id="rsvp-form" class="space-y-5">
+            <div class="space-y-2">
+              <label for="rsvp-name" class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] ml-2 font-semibold block">Guest / Family Name *</label>
+              <input id="rsvp-name" required type="text" placeholder="e.g., Aarav &amp; Diya Verma" class="w-full bg-white/[0.05] border border-white/15 rounded-2xl py-3.5 px-5 text-[#f8f4ec] placeholder:text-[#f8f4ec]/30 outline-none focus:border-[#cba35c] transition-colors" />
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="space-y-2">
+                <label for="rsvp-guests" class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] ml-2 font-semibold block">Number of Guests</label>
+                <select id="rsvp-guests" class="w-full bg-[#181411] border border-white/15 rounded-2xl py-3.5 px-5 text-[#f8f4ec] outline-none focus:border-[#cba35c] transition-colors">
+                  <option value="1">1 Guest</option>
+                  <option value="2" selected>2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                </select>
+              </div>
+              <div class="space-y-2">
+                <label for="rsvp-attending" class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] ml-2 font-semibold block">Attendance</label>
+                <select id="rsvp-attending" class="w-full bg-[#181411] border border-white/15 rounded-2xl py-3.5 px-5 text-[#f8f4ec] outline-none focus:border-[#cba35c] transition-colors">
+                  <option value="yes">Joyfully Accepts</option>
+                  <option value="no">Sadly Can't Make It</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Events Checkboxes -->
+            <div class="space-y-2">
+              <span class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] ml-2 font-semibold block">Events Attending</span>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                <label class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white/[0.04] border border-white/10 cursor-pointer text-xs hover:border-[#cba35c]/40">
+                  <input type="checkbox" name="rsvp-events" value="Mehendi" checked class="accent-[#cba35c]" />
+                  <span>Mehendi (Feb 18)</span>
+                </label>
+                <label class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white/[0.04] border border-white/10 cursor-pointer text-xs hover:border-[#cba35c]/40">
+                  <input type="checkbox" name="rsvp-events" value="Sangeet" checked class="accent-[#cba35c]" />
+                  <span>Sangeet (Feb 19)</span>
+                </label>
+                <label class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white/[0.04] border border-white/10 cursor-pointer text-xs hover:border-[#cba35c]/40 col-span-2 sm:col-span-1">
+                  <input type="checkbox" name="rsvp-events" value="Wedding &amp; Reception" checked class="accent-[#cba35c]" />
+                  <span>Wedding (Feb 20)</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="space-y-2">
+                <label for="rsvp-dietary" class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] ml-2 font-semibold block">Dietary Preference</label>
+                <select id="rsvp-dietary" class="w-full bg-[#181411] border border-white/15 rounded-2xl py-3.5 px-5 text-[#f8f4ec] outline-none focus:border-[#cba35c] transition-colors">
+                  <option value="Royal Vegetarian">Royal Vegetarian</option>
+                  <option value="Jain Cuisine">Jain Cuisine</option>
+                  <option value="Chef's Non-Veg Selection">Chef's Non-Veg Selection</option>
+                </select>
+              </div>
+              <div class="space-y-2">
+                <label for="rsvp-song" class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] ml-2 font-semibold block">Sangeet Song Request</label>
+                <input id="rsvp-song" type="text" placeholder="e.g., Kesariya / Din Shagna Da" class="w-full bg-white/[0.05] border border-white/15 rounded-2xl py-3.5 px-5 text-[#f8f4ec] placeholder:text-[#f8f4ec]/30 outline-none focus:border-[#cba35c] transition-colors" />
+              </div>
+            </div>
+
+            <div class="space-y-2">
+              <label for="rsvp-note" class="text-[10px] uppercase tracking-[0.28em] text-[#cba35c] ml-2 font-semibold block">Blessing or Note for Arjun &amp; Sia</label>
+              <textarea id="rsvp-note" rows="2" placeholder="Leave a warm wish for the couple..." class="w-full bg-white/[0.05] border border-white/15 rounded-2xl py-3 px-5 text-[#f8f4ec] placeholder:text-[#f8f4ec]/30 outline-none focus:border-[#cba35c] transition-colors resize-none"></textarea>
+            </div>
+
+            <button type="submit" class="w-full bg-[#cba35c] hover:bg-[#dfc07e] text-[#090807] font-bold uppercase tracking-[0.22em] text-xs py-4.5 py-4 rounded-2xl flex items-center justify-center gap-2.5 transition-all shadow-[0_12px_30px_rgba(203,163,92,0.28)] cursor-pointer mt-4">
+              Generate Digital Guest Pass &amp; RSVP
+            </button>
+          </form>
+
+          <!-- Personalized VIP Guest Pass (Shown After RSVP) -->
+          <div id="rsvp-pass-view" class="hidden space-y-6">
+            <div class="rounded-3xl bg-gradient-to-br from-[#231914] via-[#17110d] to-[#0f0c0a] border border-[#cba35c]/50 p-7 shadow-2xl relative overflow-hidden">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#cba35c]/20">
+                <span id="pass-status-badge" class="text-[10px] uppercase tracking-[0.28em] px-3 py-1 rounded-full bg-[#cba35c]/20 text-[#e5c483] font-semibold">Confirmed &bull; VIP Guest Pass</span>
+                <span id="pass-code" class="font-mono text-xs tracking-widest text-[#cba35c]">AS-2027-1024</span>
+              </div>
+
+              <div class="py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+                <div class="space-y-2">
+                  <p class="text-[10px] uppercase tracking-[0.25em] text-[#f8f4ec]/50">Invited Guest</p>
+                  <h3 id="pass-guest-name" class="font-royal italic text-4xl text-[#f8f4ec]">Guest Name</h3>
+                  <p class="text-xs uppercase tracking-[0.2em] text-[#e5c483]"><span id="pass-guests-count">2 Guests</span> &bull; <span id="pass-dietary">Royal Vegetarian</span></p>
+                  <p id="pass-events-list" class="text-xs text-[#f8f4ec]/65 pt-1">Mehendi &bull; Sangeet &bull; Wedding</p>
+                </div>
+
+                <!-- Decorative Royal Pass Stamp -->
+                <div class="w-24 h-24 rounded-2xl border border-[#cba35c]/40 bg-[#090807]/60 flex flex-col items-center justify-center shrink-0 mx-auto sm:mx-0">
+                  <span class="font-royal italic text-2xl text-[#cba35c]">A &amp; S</span>
+                  <span class="text-[8px] uppercase tracking-[0.25em] text-[#f8f4ec]/60 mt-1">Jaipur 2027</span>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-[#cba35c]/20 flex flex-wrap items-center justify-between gap-3 text-[11px] text-[#f8f4ec]/55">
+                <span>Mandawa Haveli, Jaipur</span>
+                <span>Feb 18 – 20, 2027</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-center gap-3">
+              <a id="whatsapp-rsvp-btn" href="#" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs uppercase tracking-[0.2em] font-semibold transition-colors">
+                Send Confirmation via WhatsApp
+              </a>
+              <button id="edit-rsvp-btn" type="button" class="px-6 py-3.5 rounded-full border border-[#cba35c]/40 hover:border-[#cba35c] text-[#e5c483] text-xs uppercase tracking-[0.2em] font-medium cursor-pointer transition-colors">
+                Edit RSVP
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 8: WISHES WALL & OUR FAMILIES
+         ==================================================================== -->
+    <section id="invited-by" class="py-24 px-6 border-t border-white/5">
+      <div class="max-w-5xl mx-auto text-center space-y-20">
+        <!-- Blessings & Wishes Wall -->
+        <div class="space-y-8 reveal-up">
+          <div>
+            <span class="text-[#cba35c] uppercase tracking-[0.4em] text-xs font-semibold block mb-3">Warm Words</span>
+            <h2 class="font-royal text-5xl md:text-6xl italic text-[#f8f4ec]">Blessings &amp; Wishes</h2>
+          </div>
+
+          <div id="wishes-wall-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+
+          <form id="quick-wish-form" class="max-w-2xl mx-auto flex flex-col sm:flex-row gap-3 pt-2">
+            <input id="quick-wish-name" type="text" required placeholder="Your Name" class="sm:w-44 bg-white/[0.04] border border-white/15 rounded-full py-3 px-5 text-sm text-[#f8f4ec] placeholder:text-[#f8f4ec]/35 outline-none focus:border-[#cba35c]" />
+            <input id="quick-wish-message" type="text" required placeholder="Write a blessing for Arjun &amp; Sia..." class="flex-1 bg-white/[0.04] border border-white/15 rounded-full py-3 px-5 text-sm text-[#f8f4ec] placeholder:text-[#f8f4ec]/35 outline-none focus:border-[#cba35c]" />
+            <button type="submit" class="px-6 py-3 rounded-full bg-[#cba35c] hover:bg-[#dfc07e] text-[#090807] font-bold uppercase tracking-[0.2em] text-[11px] cursor-pointer transition-colors">Post Wish</button>
+          </form>
+        </div>
+
+        <!-- Families -->
+        <div class="space-y-12 reveal-up pt-6">
+          <div>
+            <span class="text-[#cba35c] uppercase tracking-[0.4em] text-xs font-semibold block mb-3">With Love &amp; Blessings From</span>
+            <h2 class="font-royal text-5xl md:text-6xl italic text-[#f8f4ec]">Our Families</h2>
+            <div class="w-16 h-[1px] bg-[#cba35c]/40 mx-auto mt-5"></div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 relative">
+            <div class="py-7 px-8 rounded-3xl bg-white/[0.03] border border-white/10">
+              <span class="text-[10px] uppercase tracking-[0.3em] text-[#cba35c]/70 block mb-2">Groom's Parents</span>
+              <p class="font-royal text-2xl sm:text-3xl italic text-[#f8f4ec]">Shri Vikram Singh &amp; Smt. Meenakshi Singh</p>
+            </div>
+            <div class="py-7 px-8 rounded-3xl bg-white/[0.03] border border-white/10">
+              <span class="text-[10px] uppercase tracking-[0.3em] text-[#cba35c]/70 block mb-2">Bride's Parents</span>
+              <p class="font-royal text-2xl sm:text-3xl italic text-[#f8f4ec]">Shri Rajesh Sharma &amp; Smt. Sunita Sharma</p>
+            </div>
+          </div>
+
+          <p class="font-royal text-xl sm:text-2xl italic text-[#f8f4ec]/60 max-w-xl mx-auto leading-relaxed">
+            “Your presence is the greatest gift we could ask for. We look forward to celebrating under the Jaipur stars with you.”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-12 pb-24 border-t border-[#cba35c]/20 text-center text-[#cba35c]/70 font-royal italic text-xl">
+      Handcrafted with love for Arjun &amp; Sia &bull; Jaipur 2027
+    </footer>
+  </main>
+
+  <!-- ======================================================================
+       POLAROID LIGHTBOX MODAL
+       ====================================================================== -->
+  <div id="gallery-lightbox" class="lightbox-modal fixed inset-0 z-[120] bg-black/90 backdrop-blur-lg flex items-center justify-center p-6" role="dialog" aria-modal="true" aria-label="Gallery photo preview">
+    <button id="lightbox-close" type="button" aria-label="Close preview" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-xl cursor-pointer">&times;</button>
+    <button id="lightbox-prev" type="button" aria-label="Previous photo" class="absolute left-4 md:left-8 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">&#8249;</button>
+
+    <div class="max-w-lg w-full bg-[#f7f3ea] p-4 pb-7 rounded-sm shadow-2xl text-center">
+      <div class="aspect-square overflow-hidden bg-stone-900 mb-4">
+        <img id="lightbox-img" src="" alt="" class="w-full h-full object-cover" />
+      </div>
+      <h3 id="lightbox-title" class="font-royal italic text-3xl text-stone-900"></h3>
+      <p id="lightbox-sub" class="text-[11px] uppercase tracking-[0.25em] text-stone-500 mt-1"></p>
+    </div>
+
+    <button id="lightbox-next" type="button" aria-label="Next photo" class="absolute right-4 md:right-8 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">&#8250;</button>
+  </div>
+
+  <!-- Toast Banner -->
+  <div id="toast-banner" role="status" aria-live="polite" class="toast-banner fixed bottom-20 left-1/2 z-[130] bg-[#1a1510] border border-[#cba35c]/50 text-[#f3dca8] text-xs tracking-wider px-5 py-3 rounded-full shadow-2xl"></div>
+
+</body>
+</html>
